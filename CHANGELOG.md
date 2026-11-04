@@ -2,6 +2,14 @@
 
 ---
 
+## x-original-image-tools.user.js
+
+### [1.0.0] - 2026-11-04
+
+- First release. Open X/Twitter images at original resolution using mouse shortcuts or userscript menu commands.
+
+---
+
 ## auto-vtt-downloader.user.js
 
 ### [0.1.1] - 2026-07-17
