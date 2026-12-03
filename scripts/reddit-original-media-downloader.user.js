@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         Reddit Original Media Downloader
 // @namespace    http://tampermonkey.net/
-// @version      1.0
+// @version      1.0.1
 // @description  Redirects preview.redd.it to full-res i.redd.it and downloads original Reddit images, GIFs, and videos via hover button or right-click menu.
+// @author       MrChuw
 // @match        *://*.reddit.com/*
 // @match        *://preview.redd.it/*
 // @downloadURL  https://github.com/MrChuw/UserScripts/raw/main/scripts/reddit-original-media-downloader.user.js
@@ -96,7 +97,7 @@
                 return url.href;
             }
 
-            if (url.hostname.endsWith('giphy.com')) {
+            if (url.hostname === 'giphy.com' || url.hostname.endsWith('.giphy.com')) {
                 return url.origin + url.pathname;
             }
         } catch (e) {

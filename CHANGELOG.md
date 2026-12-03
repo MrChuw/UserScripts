@@ -4,9 +4,25 @@
 
 ## x-original-image-tools.user.js
 
+### [1.0.1] - 2026-12-02
+
+- Fix: Strict hostname validation for `pbs.twimg.com`.
+
 ### [1.0.0] - 2026-11-04
 
 - First release. Open X/Twitter images at original resolution using mouse shortcuts or userscript menu commands.
+
+---
+
+## reddit-original-media-downloader.user.js
+
+### [1.0.1] - 2026-12-02
+
+- Fix: Strict hostname validation for `giphy.com`.
+
+### [1.0.0] - 2026-12-02
+
+- First release. Redirects preview.redd.it to full-res i.redd.it and downloads original Reddit images, GIFs, and videos via hover button or right-click menu.
 
 ---
 

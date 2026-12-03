@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         X - Original Image Tools
 // @namespace    http://tampermonkey.net/
-// @version      1.0.0
+// @version      1.0.1
 // @description  Open original-resolution X images with mouse shortcuts or userscript menu commands.
 // @author       MrChuw
 // @match        https://x.com/*
@@ -36,7 +36,7 @@
     async function resolveRealImageUrl(rawUrl) {
         try {
             const parsed = new URL(rawUrl);
-            if (!parsed.hostname.includes("pbs.twimg.com")) return rawUrl;
+            if (parsed.hostname !== "pbs.twimg.com" && !parsed.hostname.endsWith(".pbs.twimg.com")) return rawUrl;
 
             parsed.searchParams.set("name", "orig");
 
