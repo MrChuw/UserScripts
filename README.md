@@ -17,6 +17,7 @@ To use any script install an extension such as [Tampermonkey](https://www.tamper
 |              [Screenshot](https://github.com/MrChuw/UserScripts#screenshot-install)              |       [Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/screenshot.user.js)        |
 |   [Youtube Share Cleaner](https://github.com/MrChuw/UserScripts#youtube-share-cleaner-install)   |  [Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/youtube-share-cleaner.user.js)  |
 | [X - Original Image Tools](https://github.com/MrChuw/UserScripts#x-original-image-tools-install) | [Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/x-original-image-tools.user.js)  |
+| [Reddit Original Media Downloader](https://github.com/MrChuw/UserScripts#reddit-original-media-downloader-install) | [Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/reddit-original-media-downloader.user.js) |
 
 The install links point directly to each script's raw GitHub file. The new X script also declares this URL as its download and update URL, so your userscript manager can use it for installation and future updates.
 
@@ -79,6 +80,12 @@ Remove the tracking from youtube sharing link.
 ## X - Original Image Tools ([Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/x-original-image-tools.user.js))
 
 Open original-resolution images from X/Twitter in a new tab. Use Alt + left click to open an image in the foreground, or Alt + right click to open it in the background. The userscript menu also provides commands to open the hovered image or all images in its post.
+
+---
+
+## Reddit Original Media Downloader ([Install](https://github.com/MrChuw/UserScripts/raw/main/scripts/reddit-original-media-downloader.user.js))
+
+Redirects preview.redd.it to full-res i.redd.it and downloads original Reddit images, GIFs, and videos via hover button or right-click menu.
 
 
 ---
